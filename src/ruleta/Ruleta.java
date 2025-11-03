@@ -20,8 +20,6 @@ import java.util.Random;
 public class Ruleta {
     /** Nombre de la ruleta */
     private String nombre; //Para el nombre.
-    /** Arreglo que contiene los numeros de la ruleta (0 a 36).*/
-    private int[] numeros = new int[37]; //Para el tamaño.
     //Esto lo utilizaremos para asignar.
     private String[] colores = {"verde", "rojo", "negro"}; // Colores.
     private HashMap<String, ArrayList<Integer>> posicionNumerosRuleta = new HashMap<>(); //Numeros.

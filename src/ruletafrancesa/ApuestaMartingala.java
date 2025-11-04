@@ -46,16 +46,16 @@ public class ApuestaMartingala extends Apuesta{
          System.out.println("Mas suerte en la prosima " + jugador.getNombreJugador() 
             + " ahora tu saldo es de " + jugador.getSaldoJugador());
             
-         // 👉 Nueva función: doblar la apuesta con límite máximo
+         
          siguienteApuestaConLimite();
          
             return false;         
         }
     }
 
-    // 🔸 Función nueva que controla que la apuesta no supere un límite
+    
     private void siguienteApuestaConLimite() {
-        int limiteMaximo = 80; // límite máximo permitido (puedes ajustarlo)
+        int limiteMaximo = 80; 
         if (apuestaActual < limiteMaximo) {
             apuestaActual *= 2;
             if (apuestaActual > limiteMaximo) {
